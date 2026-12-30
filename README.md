@@ -5,8 +5,7 @@
 Hi! My ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=oo00null.profile&left_text=Visitors&left_color=555555&right_color=5f7050) Vistor.
 
 - 🧠 AI Full-Stack Engineer，专注 **Agentic Infra**
-- ⛰️ 现就职于 `****`，做智能体强化学习的数据、训练与推理基础设施
-- 🌱 Learning Direction：Agentic RL / Agent Harness / LLM Infra / TypeScript
+- 🌱 Learning Direction： LLM Infra / Agentic RL / Agent Harness /  
 - 💻 GitHub：[@oo00null](https://github.com/oo00null)
 - 🌐 Homepage：[oo00null.github.io](https://oo00null.github.io) — 终端风格的交互式主页
 - 💬 Blog：[myBlog](https://github.com/oo00null/myBlog) — 工程实践中的踩坑与方法论沉淀
@@ -28,18 +27,10 @@ Hi! My ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=oo00null.profil
 
 ### 经历
 
-- `****` — AI4SE · Agentic RL · Infra，智能体强化学习的数据、训练与推理基础设施　`****`
-- `****` — 真实流量下的链路问题与工程效率　`****`
-- `****` — 直播场景的稳定性与性能优化　`****`
-- `****` — 番剧与影视业务线工程实践　`****`
+
 
 ### 开源
 
-- 🔧 `****` — SuperAgent harness · `maintainer`
-- 🪶 **Apache Fory** — Apache 软件基金会孵化项目，序列化框架 · `committer`
-- 🏅 `****` — Open Source Practical Award
-- ⚛️ `****` — 前端框架，跨框架组件方案 · `contributor`
-- ☁️ `****` — 云原生网关、边缘计算与 AI 应用框架 · `contributor`
 
 ### 精选项目
 
